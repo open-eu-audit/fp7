@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "332933",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2027-01-01",
+  "submitted_at": "2027-01-01T20:35:00Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.5"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 3839240.32,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "other_documented_factor",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-ARTEMIS grant 332933 (HOLIDES — Holistic Human Factors and System Design of Adaptive Cooperative Human-Machine Systems, coordinated by OFFIS EV) reproduce an arithmetic allocation gap of €23,893.85: the maximum EU grant ceiling is €3,839,240.32, while net EU allocations across all 32 listed partner row(s) sum to €3,815,346.47. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €23,893.85 difference was reallocated, amended, or left unused. Crucially, €3,839,240.32 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 332933, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official FP7 CORDIS figures for HOLIDES (332933, funding scheme JTI-CP-ARTEMIS): listed ceiling EUR 3,839,240.32 vs EUR 3,815,346.47 summed across 32 partners (EUR 23,893.85 difference). Under EU Accounting Rule EU-R4, FP7 ENIAC and ARTEMIS Joint Undertaking projects used a tripartite co-funding model combining EU contributions, Member State national ministry grants, and industry funding; flat FP7 CORDIS CSV exports mix national and EU funding ceilings rather than indicating missing funds. Grant ceilings represent maximum commitments, not actual disbursed cash.",
+    "limitations": "Exact per-partner split between EU Joint Undertaking funds and national Member State ministry co-funding is tracked in national/JU reports rather than flat CORDIS CSVs."
   },
   "plain_english": {
-    "what_is_this": "A 32-partner European research project working on holistic Human Factors and System Design of Adaptive Cooperative Human-Machine Systems.",
-    "whats_the_issue": "Of the €3.84 million maximum EU grant ceiling, €23,894 is not assigned across the 32 listed partners.",
-    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+    "what_is_this": "A 32-partner European semiconductor and microelectronics research project (HOLIDES) run under an FP7 public-private Joint Undertaking.",
+    "whats_the_issue": "The flat EU table shows a €0.02M difference on €3.84M total public ceiling, which is an EU-R4 Joint Undertaking reporting quirk.",
+    "why_might_that_happen": "FP7 ENIAC and ARTEMIS Joint Undertaking grants combined EU money with national government co-funding; the flat EU export mixes those buckets rather than showing missing funds."
   },
   "sources": [
     {

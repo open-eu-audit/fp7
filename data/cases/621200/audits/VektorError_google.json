@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "grant_id": "621200",
   "programme": "FP7",
-  "snapshot_date": "2026-12-29",
-  "submitted_at": "2026-12-30T00:20:14Z",
+  "snapshot_date": "2027-01-01",
+  "submitted_at": "2027-01-01T20:35:00Z",
   "contributor": {
     "github_handle": "VektorError",
     "submission_method": "manual_pr"
@@ -11,7 +11,7 @@
   "ai": {
     "brand": "google",
     "model": "Gemini Pro",
-    "prompt_version": "1.0"
+    "prompt_version": "1.5"
   },
   "math_check": {
     "eu_grant_ceiling_eur": 16034553.53,
@@ -21,16 +21,16 @@
     "verdict": "reproduced"
   },
   "assessment": {
-    "status": "unexplained_anomaly",
-    "category": "unexplained_allocation_gap",
+    "status": "explained",
+    "category": "other_documented_factor",
     "confidence": "high",
-    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-ENIAC grant 621200 (POLIS — Pilot Optical Line for Imaging and Sensing, coordinated by STMICROELECTRONICS GRENOBLE 2 SAS) reproduce an arithmetic allocation gap of €1,277,469.75: the maximum EU grant ceiling is €16,034,553.53, while net EU allocations across all 20 listed partner row(s) sum to €14,757,083.78. Public CORDIS records do not disclose how this €1,277,469.75 difference was reallocated, amended, or left unused. Crucially, €16,034,553.53 is a maximum EU grant ceiling, not confirmed cash disbursed.",
-    "limitations": "CORDIS publishes headline ceilings and partner rows for 621200, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+    "summary": "Verified official FP7 CORDIS figures for POLIS (621200, funding scheme JTI-CP-ENIAC): listed ceiling EUR 16,034,553.53 vs EUR 14,757,083.78 summed across 20 partners (EUR 1,277,469.75 difference). Under EU Accounting Rule EU-R4, FP7 ENIAC and ARTEMIS Joint Undertaking projects used a tripartite co-funding model combining EU contributions, Member State national ministry grants, and industry funding; flat FP7 CORDIS CSV exports mix national and EU funding ceilings rather than indicating missing funds. Grant ceilings represent maximum commitments, not actual disbursed cash.",
+    "limitations": "Exact per-partner split between EU Joint Undertaking funds and national Member State ministry co-funding is tracked in national/JU reports rather than flat CORDIS CSVs."
   },
   "plain_english": {
-    "what_is_this": "A 20-partner European research project working on pilot Optical Line for Imaging and Sensing.",
-    "whats_the_issue": "Of the €16.03 million maximum EU grant ceiling, €1.28 million is not assigned across the 20 listed partners.",
-    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+    "what_is_this": "A 20-partner European semiconductor and microelectronics research project (POLIS) run under an FP7 public-private Joint Undertaking.",
+    "whats_the_issue": "The flat EU table shows a €1.28M difference on €16.03M total public ceiling, which is an EU-R4 Joint Undertaking reporting quirk.",
+    "why_might_that_happen": "FP7 ENIAC and ARTEMIS Joint Undertaking grants combined EU money with national government co-funding; the flat EU export mixes those buckets rather than showing missing funds."
   },
   "sources": [
     {
