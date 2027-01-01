@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "621217",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 33709784.97,
+    "sum_partner_allocations_eur": 30739474.09,
+    "allocation_gap_eur": 2970310.88,
+    "partner_row_count": 20,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-ENIAC grant 621217 (PANACHE — PANACHE, coordinated by STMICROELECTRONICS CROLLES 2 SAS) reproduce an arithmetic allocation gap of €2,970,310.88: the maximum EU grant ceiling is €33,709,784.97, while net EU allocations across all 20 listed partner row(s) sum to €30,739,474.09. Public CORDIS records do not disclose how this €2,970,310.88 difference was reallocated, amended, or left unused. Crucially, €33,709,784.97 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 621217, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 20-partner European research project working on PANACHE.",
+    "whats_the_issue": "Of the €33.71 million maximum EU grant ceiling, €2.97 million is not assigned across the 20 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/621217/en",
+      "title": "CORDIS Official Project Fact Sheet — PANACHE (621217)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

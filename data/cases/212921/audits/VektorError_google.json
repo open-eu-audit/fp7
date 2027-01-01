@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "212921",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3403076.0,
+    "sum_partner_allocations_eur": 3403076.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 18,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-SICA grant 212921 (CEOP-AEGIS — Coordinated Asia-European long-term Observing system of Qinghai – Tibet Plateau hydro-meteorological processes and the Asian-monsoon systEm with Ground satellite Image data and numerical Simulations, coordinated by UNIVERSITE DE STRASBOURG) reproduce an exact arithmetic match: the maximum EU grant ceiling of €3,403,076.00 equals the exact sum of net EU allocations across all 18 listed partner row(s) (€3,403,076.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 212921, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 18-partner European research project working on coordinated Asia-European long-term Observing system of Qinghai – Tibet Plateau hydro-meteorological processes and the Asian-monsoon systEm with Ground satellite Image data and numerical Simulations.",
+    "whats_the_issue": "No discrepancy: all 18 listed partner allocations match the €3.40 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/212921/en",
+      "title": "CORDIS Official Project Fact Sheet — CEOP-AEGIS (212921)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

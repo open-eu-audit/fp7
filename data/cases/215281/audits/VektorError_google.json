@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "215281",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2982250.0,
+    "sum_partner_allocations_eur": 2988250.0,
+    "allocation_gap_eur": -6000.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-ITN grant 215281 (INTERMALTRAINING — Intervention strategies against malaria, coordinated by MEDICAL RESEARCH COUNCIL) reproduce a negative allocation gap of €-6,000.00: the maximum EU grant ceiling is €2,982,250.00, while net EU allocations across all 13 listed partner row(s) sum to €2,988,250.00 (€6,000.00 above the headline ceiling). Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 215281, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research training network studying intervention strategies against malaria.",
+    "whats_the_issue": "The 13 listed partner budgets add up to €2.99 million, which is €6,000 higher than the €2.98 million headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/215281/en",
+      "title": "CORDIS Official Project Fact Sheet — INTERMALTRAINING (215281)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

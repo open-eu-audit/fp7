@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "316560",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-31",
+  "submitted_at": "2026-12-31T14:01:03Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.1"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 4004266.76,
+    "sum_partner_allocations_eur": 4004266.67,
+    "allocation_gap_eur": 0.09,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Verified official FP7 record 316560 (STEEP): €4,004,266.76 maximum EU commitment matches €4,004,266.67 across 11 listed partner row(s) (difference €0.09). Minor €0.09 difference is within the €100 EU-R2 rounding tolerance. Note that an EU grant ceiling or commitment total represents a maximum legal limit, not necessarily actual cash disbursed.",
+    "limitations": "This audit verifies official EU open-data figures (grant ceilings and commitment totals), not non-public disbursement ledgers, bank transfers, or confidential grant amendment annexes."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research training network studying A Synergetic Training Network on Energy beam Processing: from Modelling to Industrial Applications.",
+    "whats_the_issue": "All €4.00M matches the listed partner shares cleanly on the official EU record.",
+    "why_might_that_happen": "Official partner amounts add up cleanly to the EU maximum budget ceiling under EU accounting rules; no math discrepancy found."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/316560/en",
+      "title": "CORDIS Official Project Fact Sheet — STEEP (316560)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

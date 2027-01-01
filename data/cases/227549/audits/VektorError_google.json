@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "227549",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 2999711.0,
+    "sum_partner_allocations_eur": 3270387.0,
+    "allocation_gap_eur": -270676.0,
+    "partner_row_count": 13,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-FP grant 227549 (INTERPLAY — Interplay of microbiota and gut function in the developing pig – Innovative avenues towards sustainable animal production, coordinated by WAGENINGEN UNIVERSITY) reproduce a negative allocation gap of €-270,676.00: the maximum EU grant ceiling is €2,999,711.00, while net EU allocations across all 13 listed partner row(s) sum to €3,270,387.00 (€270,676.00 above the headline ceiling). The partner table includes 2 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 227549, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 13-partner European research project working on interplay of microbiota and gut function in the developing pig – Innovative avenues towards sustainable animal production.",
+    "whats_the_issue": "The 13 listed partner budgets add up to €3.27 million, which is €270,676 higher than the €3.00 million headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/227549/en",
+      "title": "CORDIS Official Project Fact Sheet — INTERPLAY (227549)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

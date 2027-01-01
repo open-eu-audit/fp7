@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "120001",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 7373488.63,
+    "sum_partner_allocations_eur": 7154243.63,
+    "allocation_gap_eur": 219245.0,
+    "partner_row_count": 32,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-ENIAC grant 120001 (E3CAR — E3Car -> Nanoelectronics for an energy efficient electrical car, coordinated by INFINEON TECHNOLOGIES AG) reproduce an arithmetic allocation gap of €219,245.00: the maximum EU grant ceiling is €7,373,488.63, while net EU allocations across all 32 listed partner row(s) sum to €7,154,243.63. Public CORDIS records do not disclose how this €219,245.00 difference was reallocated, amended, or left unused. Crucially, €7,373,488.63 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 120001, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 32-partner European research project working on > Nanoelectronics for an energy efficient electrical car.",
+    "whats_the_issue": "Of the €7.37 million maximum EU grant ceiling, €219,245 is not assigned across the 32 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/120001/en",
+      "title": "CORDIS Official Project Fact Sheet — E3CAR (120001)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

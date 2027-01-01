@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "312071",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T10:15:08Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1738444.0,
+    "sum_partner_allocations_eur": 1738444.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 9,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-FP grant 312071 (ENVIEVAL — Development and application of new methodological frameworks for the evaluation of environmental impacts of rural development programmes in the EU, coordinated by JOHANN HEINRICH VON THUENEN-INSTITUT, BUNDESFORSCHUNGSINSTITUT FUER LAENDLICHE RAEUME, WALD UND FISCHEREI) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,738,444.00 equals the exact sum of net EU allocations across all 9 listed partner row(s) (€1,738,444.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. The partner table includes 2 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 312071, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 9-partner European research project working on development and application of new methodological frameworks for the evaluation of environmental impacts of rural development programmes in the EU.",
+    "whats_the_issue": "No discrepancy: all 9 listed partner allocations match the €1.74 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/312071/en",
+      "title": "CORDIS Official Project Fact Sheet — ENVIEVAL (312071)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

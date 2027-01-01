@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "605864",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1133256.15,
+    "sum_partner_allocations_eur": 1133256.15,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME grant 605864 (INDGEAR — On-line early damage diagnosis, prognosis and root cause analysis for Industrial multi-stage gearboxes used in the water industry, coordinated by MIKROSAY YAZILIM VE ELEKTRONIK ENERJI SANAYI TICARET ANONIM SIRKETI) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,133,256.15 equals the exact sum of net EU allocations across all 10 listed partner row(s) (€1,133,256.15, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 605864, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 10-partner European business innovation project developing on-line early damage diagnosis, prognosis and root cause analysis for Industrial multi-stage gearboxes used in the water industry.",
+    "whats_the_issue": "No discrepancy: all 10 listed partner allocations match the €1.13 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/605864/en",
+      "title": "CORDIS Official Project Fact Sheet — INDGEAR (605864)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "328288",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 265736.7,
+    "sum_partner_allocations_eur": 86685.3,
+    "allocation_gap_eur": 179051.4,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IOF grant 328288 (EGOVISION4HEALTH — Assessing Activities of Daily Living from a Wearable RGB-D Camera for In-Home Health Care Applications, coordinated by INSTITUT NATIONAL DE RECHERCHE EN INFORMATIQUE ET AUTOMATIQUE) reproduce an arithmetic allocation gap of €179,051.40: the maximum EU grant ceiling is €265,736.70, while net EU allocations across all 2 listed partner row(s) sum to €86,685.30. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €179,051.40 difference was reallocated, amended, or left unused. Crucially, €265,736.70 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 328288, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 2-partner European research training network studying assessing Activities of Daily Living from a Wearable RGB-D Camera for In-Home Health Care Applications.",
+    "whats_the_issue": "Of the €265,737 maximum EU grant ceiling, €179,051 is not assigned across the 2 listed partners.",
+    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/328288/en",
+      "title": "CORDIS Official Project Fact Sheet — EGOVISION4HEALTH (328288)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

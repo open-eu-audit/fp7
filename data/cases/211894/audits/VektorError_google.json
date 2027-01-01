@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "211894",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 956932.03,
+    "sum_partner_allocations_eur": 956932.03,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 11,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CSA-SA grant 211894 (CLIMATEWATER — Bridging the gap between adaptation strategies of climate change impacts and European water policies, coordinated by GEONARDO KORNYEZETVEDELMI TERINFORMATIKAI ES REGIONALIS PROJEKTFEJLESZTO KORLATOLT FELELOSSEGU TARSASAG) reproduce an exact arithmetic match: the maximum EU grant ceiling of €956,932.03 equals the exact sum of net EU allocations across all 11 listed partner row(s) (€956,932.03, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 211894, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 11-partner European research project working on bridging the gap between adaptation strategies of climate change impacts and European water policies.",
+    "whats_the_issue": "No discrepancy: all 11 listed partner allocations match the €956,932 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/211894/en",
+      "title": "CORDIS Official Project Fact Sheet — CLIMATEWATER (211894)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

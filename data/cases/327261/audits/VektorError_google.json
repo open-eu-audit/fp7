@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "327261",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 261627.6,
+    "sum_partner_allocations_eur": 171757.8,
+    "allocation_gap_eur": 89869.8,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IOF grant 327261 (AFROBRIDGE — The African connection and post-war design principles in architecture: the intellectual bridge to Europe and the USA, coordinated by UNIVERSITA IUAV DI VENEZIA) reproduce an arithmetic allocation gap of €89,869.80: the maximum EU grant ceiling is €261,627.60, while net EU allocations across all 1 listed partner row(s) sum to €171,757.80. Public CORDIS records do not disclose how this €89,869.80 difference was reallocated, amended, or left unused. Crucially, €261,627.60 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 327261, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying the African connection and post-war design principles in architecture: the intellectual bridge to Europe and the USA.",
+    "whats_the_issue": "Of the €261,628 maximum EU grant ceiling, €89,870 is not assigned across the 1 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/327261/en",
+      "title": "CORDIS Official Project Fact Sheet — AFROBRIDGE (327261)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

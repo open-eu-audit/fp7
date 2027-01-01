@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "218868",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3886575.0,
+    "sum_partner_allocations_eur": 0.0,
+    "allocation_gap_eur": 3886575.0,
+    "partner_row_count": 20,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "high",
+    "summary": "Official EU records for Seventh Framework Programme (FP7) grant 218868 (ECCO — European Value Chains for CO2, coordinated by SINTEF ENERGI AS) publish a maximum EU grant ceiling of €3,886,575.00 across 20 listed partner row(s), but record €0.00 in individual partner EU contributions (reproduced allocation gap €3,886,575.00, 100.0%). In legacy EU open-data exports, missing per-partner euro figures reflect incomplete table reporting rather than evidence of unspent or missing cash. Headline ceilings represent maximum EU commitments, not audited final disbursements.",
+    "limitations": "The public Seventh Framework Programme (FP7) record for 218868 lists participating organisations without publishing individual partner EU contribution amounts, and does not disclose final settled cash disbursements or grant amendments."
+  },
+  "plain_english": {
+    "what_is_this": "A 20-partner European research project working on European Value Chains for CO2.",
+    "whats_the_issue": "The public table lists 20 partners and a €3.89 million EU ceiling, but leaves all individual partner euro amounts blank.",
+    "why_might_that_happen": "Older EU public data exports often publish the headline project ceiling while omitting per-partner funding breakdowns. This is an incomplete public record, not proof of missing money."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/218868/en",
+      "title": "CORDIS Official Project Fact Sheet — ECCO (218868)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

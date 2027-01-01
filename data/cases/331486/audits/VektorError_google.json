@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "331486",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 268781.1,
+    "sum_partner_allocations_eur": 268781.1,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IOF grant 331486 (NEURON-ASTRO-NETS — ASTROCYTE REGULATION OF NEURONAL NETWORK ACTIVITY, coordinated by INSTITUT NATIONAL DE RECHERCHE EN INFORMATIQUE ET AUTOMATIQUE) reproduce an exact arithmetic match: the maximum EU grant ceiling of €268,781.10 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€268,781.10, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 331486, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying astrocyte regulation of neuronal network activity.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €268,781 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/331486/en",
+      "title": "CORDIS Official Project Fact Sheet — NEURON-ASTRO-NETS (331486)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

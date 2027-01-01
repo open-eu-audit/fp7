@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "608311",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 3630338.92,
+    "sum_partner_allocations_eur": 3530714.92,
+    "allocation_gap_eur": 99624.0,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-ITN grant 608311 (EDUWORKS — Crossing borders in the comprehensive investigation of labour market matching processes: An EU-wide, trans-disciplinary, multilevel and science-practice-bridging training network, coordinated by UNIVERSITEIT VAN AMSTERDAM) reproduce an arithmetic allocation gap of €99,624.00: the maximum EU grant ceiling is €3,630,338.92, while net EU allocations across all 7 listed partner row(s) sum to €3,530,714.92. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €99,624.00 difference was reallocated, amended, or left unused. Crucially, €3,630,338.92 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 608311, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research training network studying crossing borders in the comprehensive investigation of labour market matching processes: An EU-wide, trans-disciplinary, multilevel and science-practice-bridging training network.",
+    "whats_the_issue": "Of the €3.63 million maximum EU grant ceiling, €99,624 is not assigned across the 7 listed partners.",
+    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/608311/en",
+      "title": "CORDIS Official Project Fact Sheet — EDUWORKS (608311)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

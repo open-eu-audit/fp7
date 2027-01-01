@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "603993",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 29254828.99,
+    "sum_partner_allocations_eur": 29254828.99,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 76,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-IP grant 603993 (CORE — Consistently Optimised Resilient Secure Global Supply-Chains, coordinated by EUROPEAN COUNCIL OF TRANSPORT USERS-CONSEIL EUROPEEN DES USAGERS DES TRANSPORTS) reproduce an exact arithmetic match: the maximum EU grant ceiling of €29,254,828.99 equals the exact sum of net EU allocations across all 76 listed partner row(s) (€29,254,828.99, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. The partner table includes 6 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 603993, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 76-partner European research project working on consistently Optimised Resilient Secure Global Supply-Chains.",
+    "whats_the_issue": "No discrepancy: all 76 listed partner allocations match the €29.25 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/603993/en",
+      "title": "CORDIS Official Project Fact Sheet — CORE (603993)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

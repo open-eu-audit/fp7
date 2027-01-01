@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "243556",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1274900.0,
+    "sum_partner_allocations_eur": 1274900.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 15,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME-AG grant 243556 (INTIMIRE — INTUMESCENT MATERIALS WITH IMPROVED FIRE RETARDANT AND FLAME RESISTANT PROPERTIES FOR BUILDING and TRANSPORT APPLICATIONS, coordinated by ECOLE NATIONALE SUPERIEURE ARTS INDUSTRIES TEXTILES) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,274,900.00 equals the exact sum of net EU allocations across all 15 listed partner row(s) (€1,274,900.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 243556, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 15-partner European business innovation project developing intumescent materials with improved fire retardant and flame resistant properties for building and transport applications.",
+    "whats_the_issue": "No discrepancy: all 15 listed partner allocations match the €1.27 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/243556/en",
+      "title": "CORDIS Official Project Fact Sheet — INTIMIRE (243556)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

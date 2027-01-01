@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "218732",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 687135.0,
+    "sum_partner_allocations_eur": 687135.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CSA-SA grant 218732 (NANOMED ROUND TABLE — Nanomedicine ethical, regulatory, social and economic environment, coordinated by TECHNISCHE UNIVERSITEIT DELFT) reproduce an exact arithmetic match: the maximum EU grant ceiling of €687,135.00 equals the exact sum of net EU allocations across all 10 listed partner row(s) (€687,135.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 218732, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 10-partner European research project working on nanomedicine ethical, regulatory, social and economic environment.",
+    "whats_the_issue": "No discrepancy: all 10 listed partner allocations match the €687,135 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/218732/en",
+      "title": "CORDIS Official Project Fact Sheet — NANOMED ROUND TABLE (218732)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

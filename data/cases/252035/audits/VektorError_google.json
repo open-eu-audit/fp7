@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "252035",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 153961.0,
+    "sum_partner_allocations_eur": 153961.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IEF grant 252035 (HEARD — Development of an Intra European Auditory Speech Perception standard for hearing impaired subjects with conventional/digital hearing instrumens, hybrid devices or cochlear implants, coordinated by UNIVERSITAT ZU KOLN) reproduce an exact arithmetic match: the maximum EU grant ceiling of €153,961.00 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€153,961.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 252035, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying development of an Intra European Auditory Speech Perception standard for hearing impaired subjects with conventional/digital hearing instrumens, hybrid devices or cochlear implants.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €153,961 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/252035/en",
+      "title": "CORDIS Official Project Fact Sheet — HEARD (252035)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

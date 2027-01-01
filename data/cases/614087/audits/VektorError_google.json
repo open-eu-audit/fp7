@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "614087",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1399998.0,
+    "sum_partner_allocations_eur": 0.0,
+    "allocation_gap_eur": 1399998.0,
+    "partner_row_count": 10,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "insufficient_evidence",
+    "category": "missing_or_incomplete_data",
+    "confidence": "high",
+    "summary": "Official EU records for Seventh Framework Programme (FP7) grant 614087 (GLOBAL ITV — Interoperability of Interactive and Hybrid TV systems - A new advanced scheme for future services and applications in a global environment, coordinated by INSTITUT FUR RUNDFUNKTECHNIK GMBH) publish a maximum EU grant ceiling of €1,399,998.00 across 10 listed partner row(s), but record €0.00 in individual partner EU contributions (reproduced allocation gap €1,399,998.00, 100.0%). In legacy EU open-data exports, missing per-partner euro figures reflect incomplete table reporting rather than evidence of unspent or missing cash. Headline ceilings represent maximum EU commitments, not audited final disbursements.",
+    "limitations": "The public Seventh Framework Programme (FP7) record for 614087 lists participating organisations without publishing individual partner EU contribution amounts, and does not disclose final settled cash disbursements or grant amendments."
+  },
+  "plain_english": {
+    "what_is_this": "A 10-partner European research project working on interoperability of Interactive and Hybrid TV systems - A new advanced scheme for future services and applications in a global environment.",
+    "whats_the_issue": "The public table lists 10 partners and a €1.40 million EU ceiling, but leaves all individual partner euro amounts blank.",
+    "why_might_that_happen": "Older EU public data exports often publish the headline project ceiling while omitting per-partner funding breakdowns. This is an incomplete public record, not proof of missing money."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/614087/en",
+      "title": "CORDIS Official Project Fact Sheet — GLOBAL ITV (614087)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "283177",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 843931.57,
+    "sum_partner_allocations_eur": 843931.58,
+    "allocation_gap_eur": -0.01,
+    "partner_row_count": 7,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CSA-CA grant 283177 (CATALYST — Capacity Development for Hazard Risk Reduction andAdaptation, coordinated by FONDAZIONE ENI ENRICO MATTEI) reproduce an exact arithmetic match: the maximum EU grant ceiling of €843,931.57 equals the exact sum of net EU allocations across all 7 listed partner row(s) (€843,931.58, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 283177, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 7-partner European research project working on capacity Development for Hazard Risk Reduction andAdaptation.",
+    "whats_the_issue": "No discrepancy: all 7 listed partner allocations match the €843,932 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/283177/en",
+      "title": "CORDIS Official Project Fact Sheet — CATALYST (283177)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

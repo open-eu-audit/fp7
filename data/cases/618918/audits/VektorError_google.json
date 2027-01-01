@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "618918",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 75000.0,
+    "sum_partner_allocations_eur": 100000.0,
+    "allocation_gap_eur": -25000.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-CIG grant 618918 (EMCOREP — Emergence of complex internal representations in humans, coordinated by KOZEP-EUROPAI EGYETEM) reproduce a negative allocation gap of €-25,000.00: the maximum EU grant ceiling is €75,000.00, while net EU allocations across all 1 listed partner row(s) sum to €100,000.00 (€25,000.00 above the headline ceiling). Public CORDIS records do not explain this reporting mismatch; ceilings represent maximum EU grant limits rather than confirmed cash disbursements.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 618918, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying emergence of complex internal representations in humans.",
+    "whats_the_issue": "The 1 listed partner budgets add up to €100,000, which is €25,000 higher than the €75,000 headline EU ceiling.",
+    "why_might_that_happen": "Partner allocations exceeding a headline ceiling usually stem from grant amendments, partner transfers, or export discrepancies not reconciled in the public summary table. Ceilings are not cash paid."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/618918/en",
+      "title": "CORDIS Official Project Fact Sheet — EMCOREP (618918)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "216130",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 7496328.0,
+    "sum_partner_allocations_eur": 7146768.0,
+    "allocation_gap_eur": 349560.0,
+    "partner_row_count": 16,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP grant 216130 (PSIP — PATIENT SAFETY THROUGH INTELLIGENT PROCEDURES IN MEDICATION, coordinated by CENTRE HOSPITALIER REGIONAL ET UNIVERSITAIRE DE LILLE) reproduce an arithmetic allocation gap of €349,560.00: the maximum EU grant ceiling is €7,496,328.00, while net EU allocations across all 16 listed partner row(s) sum to €7,146,768.00. The partner table includes 3 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €349,560.00 difference was reallocated, amended, or left unused. Crucially, €7,496,328.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 216130, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 16-partner European research project working on patient safety through intelligent procedures in medication.",
+    "whats_the_issue": "Of the €7.50 million maximum EU grant ceiling, €349,560 is not assigned across the 16 listed partners.",
+    "why_might_that_happen": "The partner list shows 3 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/216130/en",
+      "title": "CORDIS Official Project Fact Sheet — PSIP (216130)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

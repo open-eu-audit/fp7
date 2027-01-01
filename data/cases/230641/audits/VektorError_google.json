@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "230641",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 579387.0,
+    "sum_partner_allocations_eur": 579387.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 4,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IAPP grant 230641 (OXY-SENSE — OXY-SENSE - A biosensor, image analysis, and work flow system platform for the study of neuronal injury and assessment of cellular bioenergetics, coordinated by ROYAL COLLEGE OF SURGEONS IN IRELAND) reproduce an exact arithmetic match: the maximum EU grant ceiling of €579,387.00 equals the exact sum of net EU allocations across all 4 listed partner row(s) (€579,387.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 230641, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 4-partner European research training network studying A biosensor, image analysis, and work flow system platform for the study of neuronal injury and assessment of cellular bioenergetics.",
+    "whats_the_issue": "No discrepancy: all 4 listed partner allocations match the €579,387 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/230641/en",
+      "title": "CORDIS Official Project Fact Sheet — OXY-SENSE (230641)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

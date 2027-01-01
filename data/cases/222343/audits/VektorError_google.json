@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "222343",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1015081.0,
+    "sum_partner_allocations_eur": 1015081.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 9,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME grant 222343 (METELCAD — Development of a Cost Effective, Low-Maintenance, On-Line Instrument to Detect Heavy Metal Concentrations in Wastewaters, coordinated by ATEKNEA SOLUTIONS HUNGARY KFT) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,015,081.00 equals the exact sum of net EU allocations across all 9 listed partner row(s) (€1,015,081.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 222343, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 9-partner European business innovation project developing development of a Cost Effective, Low-Maintenance, On-Line Instrument to Detect Heavy Metal Concentrations in Wastewaters.",
+    "whats_the_issue": "No discrepancy: all 9 listed partner allocations match the €1.02 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/222343/en",
+      "title": "CORDIS Official Project Fact Sheet — METELCAD (222343)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

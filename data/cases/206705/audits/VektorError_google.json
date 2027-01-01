@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "206705",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 199913.28,
+    "sum_partner_allocations_eur": 199913.28,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CSA-SA grant 206705 (IRF — Improve the Research activities of Foggia university by an action plan aimed to upgrade and reinforce its RTD potential, coordinated by UNIVERSITA DEGLI STUDI DI FOGGIA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €199,913.28 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€199,913.28, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 206705, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research project focused on improve the Research activities of Foggia university by an action plan aimed to upgrade and reinforce its RTD potential.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €199,913 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/206705/en",
+      "title": "CORDIS Official Project Fact Sheet — IRF (206705)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

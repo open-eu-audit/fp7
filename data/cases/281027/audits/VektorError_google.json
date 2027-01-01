@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "281027",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:38:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 7060000.0,
+    "sum_partner_allocations_eur": 7060000.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 19,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-IP grant 281027 (CLEAN4YIELD — Contamination and defect control for increased yield for large scale R2R production of OPV and OLED, coordinated by NEDERLANDSE ORGANISATIE VOOR TOEGEPAST NATUURWETENSCHAPPELIJK ONDERZOEK TNO) reproduce an exact arithmetic match: the maximum EU grant ceiling of €7,060,000.00 equals the exact sum of net EU allocations across all 19 listed partner row(s) (€7,060,000.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. The partner table includes 4 ended participation entry/entries, with all remaining partner allocations reconciling exactly to the headline ceiling. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 281027, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 19-partner European research project working on contamination and defect control for increased yield for large scale R2R production of OPV and OLED.",
+    "whats_the_issue": "No discrepancy: all 19 listed partner allocations match the €7.06 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/281027/en",
+      "title": "CORDIS Official Project Fact Sheet — CLEAN4YIELD (281027)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

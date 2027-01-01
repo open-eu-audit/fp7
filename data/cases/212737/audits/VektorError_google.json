@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "212737",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 206356.0,
+    "sum_partner_allocations_eur": 206356.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 3,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CSA-SA grant 212737 (ARCH — Agenda for Research on Chernobyl Health (ARCH): to develop of a Strategic Plan for Research on the Health Consequences of Radiation from the Chernobyl Accident, coordinated by CENTRE INTERNATIONAL DE RECHERCHE SUR LE CANCER) reproduce an exact arithmetic match: the maximum EU grant ceiling of €206,356.00 equals the exact sum of net EU allocations across all 3 listed partner row(s) (€206,356.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 212737, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 3-partner European research project working on agenda for Research on Chernobyl Health: to develop of a Strategic Plan for Research on the Health Consequences of Radiation from the Chernobyl Accident.",
+    "whats_the_issue": "No discrepancy: all 3 listed partner allocations match the €206,356 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/212737/en",
+      "title": "CORDIS Official Project Fact Sheet — ARCH (212737)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

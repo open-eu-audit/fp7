@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "214889",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 5386792.0,
+    "sum_partner_allocations_eur": 5214278.0,
+    "allocation_gap_eur": 172514.0,
+    "partner_row_count": 12,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP grant 214889 (INTERESTED — INTERoperable Embedded Systems Toolchain for Enhanced rapid Design, prototyping and code generation, coordinated by ESTEREL TECHNOLOGIES SA) reproduce an arithmetic allocation gap of €172,514.00: the maximum EU grant ceiling is €5,386,792.00, while net EU allocations across all 12 listed partner row(s) sum to €5,214,278.00. The partner table includes 1 ended participation row(s), which may reflect partners leaving or restructuring without a fully reconciled public table. Public CORDIS records do not disclose how this €172,514.00 difference was reallocated, amended, or left unused. Crucially, €5,386,792.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 214889, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 12-partner European research project working on INTERoperable Embedded Systems Toolchain for Enhanced rapid Design, prototyping and code generation.",
+    "whats_the_issue": "Of the €5.39 million maximum EU grant ceiling, €172,514 is not assigned across the 12 listed partners.",
+    "why_might_that_happen": "The partner list shows 1 partner(s) ended participation, and public EU records do not publish the amendment showing whether the unassigned ceiling was cut, reallocated, or never spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/214889/en",
+      "title": "CORDIS Official Project Fact Sheet — INTERESTED (214889)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

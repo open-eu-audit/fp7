@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "237528",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T13:00:49Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 119208.7,
+    "sum_partner_allocations_eur": 119208.7,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 1,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) MC-IIF grant 237528 (MIELT1D — MHC Class I Expression Level in Type 1 Diabetes, coordinated by UNIVERSITE DE LA MEDITERRANEE D'AIX-MARSEILLE II) reproduce an exact arithmetic match: the maximum EU grant ceiling of €119,208.70 equals the exact sum of net EU allocations across all 1 listed partner row(s) (€119,208.70, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 237528, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A European research fellowship studying MHC Class I Expression Level in Type 1 Diabetes.",
+    "whats_the_issue": "No discrepancy: the sole beneficiary match the €119,209 maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/237528/en",
+      "title": "CORDIS Official Project Fact Sheet — MIELT1D (237528)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

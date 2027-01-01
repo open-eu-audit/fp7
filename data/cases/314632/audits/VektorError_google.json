@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "314632",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 16785372.0,
+    "sum_partner_allocations_eur": 15024587.8,
+    "allocation_gap_eur": 1760784.2,
+    "partner_row_count": 21,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) CP-SoU grant 314632 (EU-GUGLE — European cities serving as Green Urban Gate towards Leadership in sustainable Energy, coordinated by FUNDACION CENER) reproduce an arithmetic allocation gap of €1,760,784.20: the maximum EU grant ceiling is €16,785,372.00, while net EU allocations across all 21 listed partner row(s) sum to €15,024,587.80. Public CORDIS records do not disclose how this €1,760,784.20 difference was reallocated, amended, or left unused. Crucially, €16,785,372.00 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 314632, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 21-partner European research project working on European cities serving as Green Urban Gate towards Leadership in sustainable Energy.",
+    "whats_the_issue": "Of the €16.79 million maximum EU grant ceiling, €1.76 million is not assigned across the 21 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/314632/en",
+      "title": "CORDIS Official Project Fact Sheet — EU-GUGLE (314632)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

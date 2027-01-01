@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "621200",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T00:20:14Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 16034553.53,
+    "sum_partner_allocations_eur": 14757083.78,
+    "allocation_gap_eur": 1277469.75,
+    "partner_row_count": 20,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "unexplained_anomaly",
+    "category": "unexplained_allocation_gap",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) JTI-CP-ENIAC grant 621200 (POLIS — Pilot Optical Line for Imaging and Sensing, coordinated by STMICROELECTRONICS GRENOBLE 2 SAS) reproduce an arithmetic allocation gap of €1,277,469.75: the maximum EU grant ceiling is €16,034,553.53, while net EU allocations across all 20 listed partner row(s) sum to €14,757,083.78. Public CORDIS records do not disclose how this €1,277,469.75 difference was reallocated, amended, or left unused. Crucially, €16,034,553.53 is a maximum EU grant ceiling, not confirmed cash disbursed.",
+    "limitations": "CORDIS publishes headline ceilings and partner rows for 621200, but does not disclose signed grant amendments, reallocation notices, or audited final EU cash disbursements."
+  },
+  "plain_english": {
+    "what_is_this": "A 20-partner European research project working on pilot Optical Line for Imaging and Sensing.",
+    "whats_the_issue": "Of the €16.03 million maximum EU grant ceiling, €1.28 million is not assigned across the 20 listed partners.",
+    "why_might_that_happen": "Public EU records do not publish grant amendments showing whether the unassigned ceiling was redistributed, reduced, or left unused. A grant ceiling is a maximum budget, not cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/621200/en",
+      "title": "CORDIS Official Project Fact Sheet — POLIS (621200)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

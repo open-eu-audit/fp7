@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "222021",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1137400.0,
+    "sum_partner_allocations_eur": 1137400.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 8,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) BSG-SME grant 222021 (PROBIO-HYSENS — Process gas analysis for bio and hydrogen gas mixtures using new high pressure in Situ sensors, coordinated by RUBOTHERM GMBH) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,137,400.00 equals the exact sum of net EU allocations across all 8 listed partner row(s) (€1,137,400.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 222021, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A 8-partner European business innovation project developing process gas analysis for bio and hydrogen gas mixtures using new high pressure in Situ sensors.",
+    "whats_the_issue": "No discrepancy: all 8 listed partner allocations match the €1.14 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/222021/en",
+      "title": "CORDIS Official Project Fact Sheet — PROBIO-HYSENS (222021)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}

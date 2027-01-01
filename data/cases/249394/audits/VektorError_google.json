@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "grant_id": "249394",
+  "programme": "FP7",
+  "snapshot_date": "2026-12-29",
+  "submitted_at": "2026-12-30T11:49:45Z",
+  "contributor": {
+    "github_handle": "VektorError",
+    "submission_method": "manual_pr"
+  },
+  "ai": {
+    "brand": "google",
+    "model": "Gemini Pro",
+    "prompt_version": "1.0"
+  },
+  "math_check": {
+    "eu_grant_ceiling_eur": 1105240.0,
+    "sum_partner_allocations_eur": 1105240.0,
+    "allocation_gap_eur": 0.0,
+    "partner_row_count": 2,
+    "verdict": "reproduced"
+  },
+  "assessment": {
+    "status": "explained",
+    "category": "clean_match",
+    "confidence": "high",
+    "summary": "Official EU CORDIS records for Seventh Framework Programme (FP7) ERC-AG grant 249394 (EBLA CHORA — The early state and its chora. Towns, villages and landscape at Ebla in Syria during the 3rd Millennium BC. Royal archives, visual and material culture, remote sensing and artificial neural networks, coordinated by UNIVERSITA DEGLI STUDI DI ROMA LA SAPIENZA) reproduce an exact arithmetic match: the maximum EU grant ceiling of €1,105,240.00 equals the exact sum of net EU allocations across all 2 listed partner row(s) (€1,105,240.00, allocation gap €0.00). Live CORDIS verification confirms the grant is closed after completing its scheduled term with no termination flag. Headline ceilings represent maximum EU commitments rather than audited final cash disbursements.",
+    "limitations": "CORDIS publishes maximum EU grant ceilings and partner allocations for 249394, but does not disclose actual interim or final cash disbursements, national co-funding payouts, or internal financial audit statements."
+  },
+  "plain_english": {
+    "what_is_this": "A frontier European research project investigating the early state and its chora. Towns, villages and landscape at Ebla in Syria during the 3rd Millennium BC. Royal archives, visual and material culture, remote sensing and artificial neural networks.",
+    "whats_the_issue": "No discrepancy: all 2 listed partner allocations match the €1.11 million maximum EU grant ceiling to the cent, and the grant is marked closed normally.",
+    "why_might_that_happen": "This is a clean-control check confirming the public partner table adds up exactly to the EU ceiling. Grant ceilings are maximum budgets, not final cash spent."
+  },
+  "sources": [
+    {
+      "url": "https://cordis.europa.eu/project/id/249394/en",
+      "title": "CORDIS Official Project Fact Sheet — EBLA CHORA (249394)",
+      "source_type": "official_eu",
+      "accessed_date": "2026-12-30"
+    }
+  ]
+}
